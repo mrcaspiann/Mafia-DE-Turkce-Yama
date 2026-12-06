@@ -1,0 +1,23 @@
+MAFIA: DEFINITIVE EDITION - TÜRKÇE YAMA v1.0
+=============================================
+
+KURULUM
+1. Bu klasördeki Kur.bat dosyasını çalıştırın.
+   Oyun klasörü Steam'den otomatik bulunur.
+   Bulunamazsa bu klasörün tüm içeriğini oyun klasörüne
+   (mafiadefinitiveedition.exe yanına) kopyalayıp Kur.bat'ı oradan çalıştırın.
+2. Oyunda dil "English" olarak kalmalıdır. Yama İngilizcenin yerine geçer.
+
+KALDIRMA
+Kaldir.bat dosyasını çalıştırın.
+Alternatif: Steam > Mafia: Definitive Edition > Özellikler > Yüklü Dosyalar >
+"Oyun dosyalarının bütünlüğünü doğrula".
+
+OYUN GÜNCELLENİRSE
+Oyun İngilizceye dönerse Kur.bat'ı tekrar çalıştırın.
+Kurulum uyarı verip durursa güncelleme dosyaları değiştirmiştir.
+Bu durumda yamanın yeni sürümünü bekleyin.
+
+Yama kayıt dosyalarına dokunmaz.
+Gayriresmî hayran çalışmasıdır. Hangar 13 / 2K ile bağlantısı yoktur.
+Kaynak ve hata bildirimi: https://github.com/mrcaspiann
