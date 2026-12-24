@@ -1,33 +1,83 @@
 # Mafia: Definitive Edition – Türkçe Yama
 
-Mafia: Definitive Edition (Steam, PC) için gayriresmî Türkçe yama. Yama oyunun **İngilizce** dilinin yerine geçer.
+Mafia: Definitive Edition için Türkçe yama. Menüler, altyazılar, görevler, HUD ve ipuçları Türkçe. Tek tıkla kurulum ve kaldırma.
 
-**Neler Türkçe:**
-- Menüler, ayarlar ve başlangıç ekranı
-- Görevler ve hedefler, HUD ve ipuçları
-- Ara sahne ve oyun içi altyazılar (tüm diyaloglar)
-- Toplanabilirler ve kartların açıklamaları, yükleme ekranı yazıları
+**Hazırlayan:** [Mr. Caspian](https://steamcommunity.com/id/MrCaspian/) · **Steam rehberi:** [aç](https://steamcommunity.com/sharedfiles/filedetails/?id=3852054131)
 
-Yazı tiplerine Türkçe harfler (ı İ ş Ş ğ Ğ) eklenmiştir.
+## Yama Hakkında
 
-İstatistik: ~17 900 benzersiz metin, oyundaki 27 635 satırın 26 930'u.
+Lost Heaven'ın sokaklarını artık Türkçe yaşayın! Bu yama oyunun **İngilizce** dilinin yerine geçer ve oyunu baştan sona Türkçe yapar.
 
-## Kurulum (oyuncular için)
+### Neler Türkçe?
 
-1. [Releases](../../releases) sayfasından `Mafia-DE-Turkce-Yama-vX.Y.zip` dosyasını indirin.
-2. Zip'i herhangi bir klasöre çıkarın.
-3. `Kur.bat` dosyasını çalıştırın.
-   - Oyun klasörünü Steam kütüphanelerinden kendisi bulur.
-   - Bulamazsa zip'in içeriğini oyun klasörüne (`mafiadefinitiveedition.exe` yanına) kopyalayıp oradan çalıştırın.
-4. Oyunda dil **English** olarak kalmalıdır.
+- Ana menü, ayarlar ve başlangıç ekranı
+- Tüm ara sahne ve oyun içi diyalog altyazıları
+- Görevler, hedefler, HUD ve ipuçları
+- Toplanabilirler, kartlar ve dergi açıklamaları
+- Yükleme ekranı yazıları
 
-Kurulum orijinal dosyaları `<oyun>\_tr_yama_yedek` klasörüne yedekler.
+### Özellikler
 
-**Kaldırma:** `Kaldir.bat` çalıştırın. Alternatif olarak Steam'de şu yolu izleyin: Mafia: Definitive Edition › Özellikler › Yüklü Dosyalar › **Oyun dosyalarının bütünlüğünü doğrula**.
+- ~17.900 benzersiz metin çevrildi (oyundaki satırların %97'si).
+- Yazı tiplerine Türkçe karakterler eklendi: **ı İ ş Ş ğ Ğ**
+- Büyük harfli yazılarda "İ" doğru görünür.
+- Diyaloglar karakterlerin ağzına uygun çevrildi, gangster jargonu korundu.
+- Oyun baştan sona bu yamayla oynanarak test edildi.
+- Kayıt dosyalarına (save) dokunmaz, istediğiniz zaman kaldırılabilir.
 
-**Oyun güncellenirse:** Steam yamalı dosyaların üzerine yazabilir ve oyun İngilizceye döner. Bu durumda `Kur.bat` dosyasını tekrar çalıştırın. Güncelleme dosyaların içeriğini değiştirdiyse kurulum oyunu bozmamak için durur ve uyarı verir. O zaman yamanın yeni sürümünü bekleyin.
+*Not: Seslendirme İngilizcedir. Jenerik ve lisans metinleri ile orijinalinde de İtalyanca olan repliklere dokunulmadı.*
 
-> Yama yalnızca dil ve yazı tipi dosyalarını değiştirir. Kayıt dosyalarına (save) dokunmaz.
+## İndirme
+
+**[► Türkçe Yamayı İndir (GitHub)](https://github.com/mrcaspiann/Mafia-DE-Turkce-Yama/releases/latest)**
+
+Açılan sayfada **Assets** kısmındaki **Mafia-DE-Turkce-Yama-v1.0.zip** dosyasına tıklayın (yaklaşık 7 MB).
+
+Yama oyunun **Steam** sürümü için hazırlandı.
+
+## Kurulum
+
+1. Oyunu kapatın.
+2. İndirdiğiniz zip dosyasını herhangi bir klasöre çıkarın.
+3. **Kur.bat** dosyasına çift tıklayın. Oyun klasörü otomatik bulunur.
+4. "Türkçe yama kuruldu!" yazısını görünce pencereyi kapatın.
+5. Oyunda dil **English** olarak kalmalı (yama İngilizcenin yerine geçer).
+
+**Oyun klasörü bulunamazsa:** Zip'in tüm içeriğini oyun klasörüne kopyalayıp Kur.bat'ı oradan çalıştırın. (Steam > oyuna sağ tık > Yönet > Yerel dosyalara göz at)
+
+*Kurulum orijinal dosyaları oyun klasöründeki "_tr_yama_yedek" klasörüne yedekler.*
+
+## Kaldırma
+
+**Kaldir.bat** dosyasını çalıştırın. Oyun orijinal hâline döner.
+
+**Alternatif:** Steam > oyuna sağ tık > Özellikler > Yüklü Dosyalar > **Oyun dosyalarının bütünlüğünü doğrula**.
+
+## Sık Sorulan Sorular
+
+**Oyun hâlâ İngilizce.**  
+Ayarlar > Dil kısmında dilin English olduğunu kontrol edin.
+
+**Oyun güncellendi, Türkçe gitti.**  
+Kur.bat'ı tekrar çalıştırın.
+
+**Sürüm uyuşmuyor uyarısı alıyorum.**  
+Hiçbir dosya değiştirilmemiştir. Steam'den oyun dosyalarının bütünlüğünü doğrulayıp Kur.bat'ı tekrar çalıştırın. Uyarı sürerse oyun güncellenmiştir, lütfen yorumlarda bildirin.
+
+**Kur.bat hata veriyor.**  
+Sağ tıklayıp "Yönetici olarak çalıştır" deneyin.
+
+**Antivirüs uyarı veriyor.**  
+Kur.bat kısa bir PowerShell betiğini çalıştırır, Not Defteri ile okuyabilirsiniz.
+
+**Kayıtlarım silinir mi?**  
+Hayır. Yama kayıt dosyalarına dokunmaz.
+
+**Oyunun tamamı test edildi mi?**  
+Evet, oyun baştan sona bu yamayla oynandı.
+
+**Çeviri hatası buldum.**  
+Steam rehberinin yorumlarına veya GitHub'da [Issues](https://github.com/mrcaspiann/Mafia-DE-Turkce-Yama/issues) bölümüne yazın. Ekran görüntüsü ve oyunun neresinde olduğunu eklerseniz çok yardımcı olur.
 
 ## Değişen dosyalar
 
@@ -79,8 +129,14 @@ python tools\build.py "C:\...\steamapps\common\Mafia Definitive Edition" dist
   - Böylece büyük harfli metinlerde "İ" doğru görünür.
 - **Yer tutucular olduğu gibi kalmalıdır:** `#E_CTRL_…#`, `%s`, `%d`, `<b>`, `[RET]`.
 
-## Katkı
-Hata veya çeviri önerisi için Issue açın. Mümkünse ekran görüntüsü ve geçtiği yeri (görev adı) ekleyin.
+## Teşekkürler
 
-## Yasal
-Gayriresmî hayran çalışmasıdır. Hangar 13 / 2K Games ile bağlantısı yoktur. Mafia ve ilgili markalar sahiplerine aittir. Oyunu yasal olarak satın almış olmanız gerekir.
+Yamayı beğendiyseniz Steam rehberine **puan vermeyi** ve **favorilere eklemeyi** unutmayın.
+
+**Diğer Türkçe yamalarım:**
+
+- [Blacksad: Under the Skin](https://steamcommunity.com/sharedfiles/filedetails/?id=3847568894)
+- [SteamWorld Quest](https://steamcommunity.com/sharedfiles/filedetails/?id=3848775853)
+- [Red Dead Redemption 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3862503227)
+
+*Bu yama gayriresmî ve ücretsiz bir hayran çalışmasıdır. Hangar 13 / 2K Games ile bağlantısı yoktur. Bütün haklar sahiplerine aittir. Oyunun yasal bir kopyası gerekir.*
