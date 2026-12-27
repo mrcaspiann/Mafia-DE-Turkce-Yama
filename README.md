@@ -139,5 +139,6 @@ Yamayı beğendiyseniz Steam rehberine **puan vermeyi** ve **favorilere eklemeyi
 - [SteamWorld Quest](https://steamcommunity.com/sharedfiles/filedetails/?id=3862697489)
 - [Red Dead Redemption 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3862503227)
 - [The Thaumaturge](https://steamcommunity.com/sharedfiles/filedetails/?id=3863766376)
+- [Thronebreaker: The Witcher Tales](https://steamcommunity.com/sharedfiles/filedetails/?id=3864418139)
 
 *Bu yama gayriresmî ve ücretsiz bir hayran çalışmasıdır. Hangar 13 / 2K Games ile bağlantısı yoktur. Bütün haklar sahiplerine aittir. Oyunun yasal bir kopyası gerekir.*
